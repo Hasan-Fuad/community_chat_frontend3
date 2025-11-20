@@ -1,0 +1,25 @@
+.textareaContainer textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 12px 14px;
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+    border: 1px solid #333;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: 'Inter', system-ui, sans-serif;
+    resize: vertical;
+    outline: none;
+    transition: all 0.25s ease;
+    box-shadow: 0 0 0 0 transparent;
+}
+
+.modern-textarea::placeholder {
+    color: #777;
+}
+
+.modern-textarea:focus {
+    border-color: #6d9dfb;
+    box-shadow: 0 0 0 3px rgba(109, 157, 251, 0.2);
+    background-color: #222;
+}

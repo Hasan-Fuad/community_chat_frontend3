@@ -1,0 +1,141 @@
+:root {
+    --card-dark: #1e1e1e;
+    --text-light: #eaeaea;
+    --text-muted: #a1a1a1;
+    --accent: #007bff;
+    --border-color: #2c2c2c;
+}
+
+.profile-layout {
+    display: flex;
+    max-width: 1400px;
+    margin: 40px auto;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.profile-sidebar {
+    flex: 1;
+}
+
+.user-card {
+    background: var(--card-dark);
+    padding: 32px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.user-avatar-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 14px;
+}
+
+.user-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+}
+
+.user-name {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+.user-bio {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+}
+
+.user-stats {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 18px;
+}
+
+.user-stats div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.user-stats strong {
+    color: var(--text-light);
+    font-size: 1rem;
+}
+
+.edit-btn {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.edit-btn:hover {
+    background: #005fcc;
+}
+
+.profile-content {
+    flex: 2;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.divider {
+    flex: 1;
+    height: 1px;
+    background: var(--border-color);
+    margin-left: 20px;
+    opacity: 0.6;
+}
+
+.info-field {
+    margin: 1em 0;
+}
+
+.info-field strong {
+    text-align: left;
+}
+
+@media (max-width: 800px) {
+    .profile-layout {
+        flex-direction: column;
+    }
+
+    .profile-sidebar {
+        max-width: 100%;
+    }
+
+    .user-stats {
+        justify-content: space-between;
+    }
+
+    .divider {
+        display: none;
+    }
+}
